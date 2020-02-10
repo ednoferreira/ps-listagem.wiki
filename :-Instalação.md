@@ -1,5 +1,5 @@
 ### Passo 1
-Em seu projeto Laravel, altere o composer.json como abaixo:
+Em seu projeto Laravel, altere alguns itens do composer.json como abaixo:
 
 ```json
 "require": {

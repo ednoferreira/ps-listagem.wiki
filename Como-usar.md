@@ -43,7 +43,7 @@ $listagem->setColunas([
            return strtoupper($nome);
         }
      ],
-    'email' => ['E-mail'],
+    'email' => 'E-mail',
     'data_nascimento' => [
         'label' => 'Data de nascimento',
         'callback' => function($data) {
